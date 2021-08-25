@@ -1,1 +1,1 @@
-Hello Github Wiki!
+実装にあたってのメモ置き場
